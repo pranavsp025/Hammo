@@ -1,0 +1,7 @@
+{
+  "uuid": "hammo@pranavsp025.github.io",
+  "name": "Hammo",
+  "description": "A hamster who lives on your desktop: he strolls along the bottom of the screen and on top of windows. Pet him, feed him, dance and work out with him, or pick him up and drop him somewhere.",
+  "shell-version": ["45", "46", "47", "48"],
+  "version-name": "1.3"
+}
