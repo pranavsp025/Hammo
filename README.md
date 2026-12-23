@@ -1,12 +1,27 @@
 # Hammo
 
-A hamster who lives on your GNOME desktop (45 to 48). He strolls along the bottom of the screen and on top of windows, and rides along when you move them.
+A hamster who lives on your desktop, on GNOME (45 to 48) or Windows (10 and 11). He strolls along the bottom of the screen and on top of windows, and rides along when you move them.
+
+## GNOME
 
 ```bash
 ./install.sh                                          # once, then log out and in
 gnome-extensions enable hammo@pranavsp025.github.io   # wake him up
 gnome-extensions disable hammo@pranavsp025.github.io  # send him away
 ```
+
+## Windows
+
+Open `site/Hammo.exe`. There is nothing to install. It isn't signed, so Windows may warn you the first time: press **More info**, then **Run anyway**. His icon next to the clock has **Start with Windows** and **Send him away**.
+
+`windows/build.sh` makes the exe on Linux, with the .NET SDK or Docker. What is different there:
+
+- He doesn't notice notifications or switching desktops.
+- "Music" is any sound that lasts 5 seconds while nothing uses the microphone, so he keeps still in calls. He only checks how loud it is.
+
+`windows/Hammo.cs` is the same hamster as `extension/extension.js`: when one changes, change the other.
+
+## What he does
 
 - **Click** him: he winks and you get a heart. If he was asleep, he wakes up.
 - **Click him 4 times quickly**: he gets angry.
